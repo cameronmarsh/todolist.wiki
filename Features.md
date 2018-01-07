@@ -1,6 +1,12 @@
 # Features
 
 * Create a new list
+    * List Title
 * Create a new task within an existing list
-     * Due date
-     * 
+    * Due date
+    * Title
+    * Description
+* Edit an existing task
+* Mark a task as completed, unmark a completed task
+* Global ID system
+* Archive completed tasks

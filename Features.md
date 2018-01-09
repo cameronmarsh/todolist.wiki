@@ -15,6 +15,10 @@
 ```todo add task list```
 
 * Edit an existing task
+* Remove an existing task by its ID
+
+```todo rm <id>```
+
 * Mark a task as completed, unmark a completed task
 * Global ID system
 * Archive completed tasks

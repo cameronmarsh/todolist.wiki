@@ -1,4 +1,9 @@
 # Features
+* Show the content of your added todo list
+    * Organized by sublist, in order added
+    * Change the ordering by due date? Make it optional?
+
+```todo list```
 
 * Create a new list
     * List Title

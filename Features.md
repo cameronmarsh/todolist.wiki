@@ -7,12 +7,15 @@
 
 * Create a new list
     * List Title
+
+
+
 * Create a new task within an existing list
     * Due date
     * Title
     * Description
 
-```todo add task list```
+```todo add task```
 
 * Edit an existing task
 * Remove an existing task by its ID
@@ -20,5 +23,8 @@
 ```todo rm <id>```
 
 * Mark a task as completed, unmark a completed task
-* Global ID system
+
+```todo com <id>```
+```todo uncom <id>```
+
 * Archive completed tasks
